@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="210" viewBox="0 0 495 210" role="img" aria-label="Igor — GitHub stats">
+<title>Igor — GitHub stats</title>
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  <linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="491" height="206" rx="16" fill="#0a0118"/>
+<rect x="2" y="2" width="491" height="206" rx="16" fill="none" stroke="url(#bd)" stroke-width="2" filter="url(#gl)" opacity=".9"/>
+<text x="24" y="36" class="h">// stats</text>
+<defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2bd6" stop-opacity=".45"/><stop offset="1" stop-color="#ff2bd6" stop-opacity="0"/></linearGradient></defs>
+<style>
+  .h{font:700 14px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#00e5ff;letter-spacing:2px}
+  .n{font:800 34px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+  .l{font:600 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#c9b8ff;letter-spacing:1px;text-transform:uppercase}
+  .s{font:600 11px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#8b7fb0}
+  .f{opacity:0;animation:up .5s ease-out forwards}
+  @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .ln{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.2s .3s ease-out forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<text x="471" y="36" text-anchor="end" class="s">3,381 all-time · 49 repos</text>
+<g class="f" style="animation-delay:0s"><text x="24" y="88" class="n" fill="url(#num)" filter="url(#gl)">3,378</text><text x="24" y="110" class="l">contributions 2026</text></g><g class="f" style="animation-delay:0.15s"><text x="180" y="88" class="n" fill="url(#num)" filter="url(#gl)">14</text><text x="180" y="110" class="l">day streak</text></g><g class="f" style="animation-delay:0.3s"><text x="336" y="88" class="n" fill="url(#num)" filter="url(#gl)">22</text><text x="336" y="110" class="l">longest streak</text></g>
+<path d="M24.0 188.0 L32.6 188.0 L41.2 188.0 L49.8 188.0 L58.4 188.0 L67.0 188.0 L75.6 188.0 L84.2 188.0 L92.8 188.0 L101.4 188.0 L110.0 187.9 L118.6 188.0 L127.2 188.0 L135.8 188.0 L144.3 188.0 L152.9 188.0 L161.5 188.0 L170.1 188.0 L178.7 188.0 L187.3 188.0 L195.9 188.0 L204.5 188.0 L213.1 188.0 L221.7 188.0 L230.3 188.0 L238.9 187.3 L247.5 188.0 L256.1 174.2 L264.7 186.8 L273.3 187.4 L281.9 187.7 L290.5 155.2 L299.1 186.5 L307.7 177.0 L316.3 185.5 L324.9 187.4 L333.5 178.0 L342.1 173.5 L350.7 176.7 L359.3 150.4 L367.8 161.9 L376.4 170.0 L385.0 161.2 L393.6 158.0 L402.2 150.4 L410.8 157.1 L419.4 160.0 L428.0 181.1 L436.6 176.3 L445.2 146.7 L453.8 136.0 L462.4 150.2 L471.0 178.8 L471 188 L24 188 Z" fill="url(#ar)"/>
+<path d="M24.0 188.0 L32.6 188.0 L41.2 188.0 L49.8 188.0 L58.4 188.0 L67.0 188.0 L75.6 188.0 L84.2 188.0 L92.8 188.0 L101.4 188.0 L110.0 187.9 L118.6 188.0 L127.2 188.0 L135.8 188.0 L144.3 188.0 L152.9 188.0 L161.5 188.0 L170.1 188.0 L178.7 188.0 L187.3 188.0 L195.9 188.0 L204.5 188.0 L213.1 188.0 L221.7 188.0 L230.3 188.0 L238.9 187.3 L247.5 188.0 L256.1 174.2 L264.7 186.8 L273.3 187.4 L281.9 187.7 L290.5 155.2 L299.1 186.5 L307.7 177.0 L316.3 185.5 L324.9 187.4 L333.5 178.0 L342.1 173.5 L350.7 176.7 L359.3 150.4 L367.8 161.9 L376.4 170.0 L385.0 161.2 L393.6 158.0 L402.2 150.4 L410.8 157.1 L419.4 160.0 L428.0 181.1 L436.6 176.3 L445.2 146.7 L453.8 136.0 L462.4 150.2 L471.0 178.8" fill="none" stroke="#ff2bd6" stroke-width="2" stroke-linejoin="round" class="ln" filter="url(#gl)"/>
+<text x="471" y="202" text-anchor="end" class="s">last 12 months, weekly</text>
+</svg>

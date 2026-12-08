@@ -1,0 +1,55 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every night, 00:17 in Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    env:
+      # A personal access token that can read your private repos (classic: `repo` scope,
+      # or fine-grained: all repositories, Metadata read-only). Without it the stats cards
+      # are left as they are and only the snake is refreshed.
+      STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build stats cards
+        if: env.STATS_TOKEN != ''
+        run: node scripts/build-cards.mjs
+        env:
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+
+      - name: Build contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-terminal.svg?palette=github-dark&color_snake=#39d353
+            dist/snake-neon.svg?palette=github-dark&color_snake=#ff2bd6&color_dots=#1a0b2e,#3a0ca3,#7209b7,#b5179e,#ff2bd6
+
+      - name: Commit changes
+        run: |
+          cp dist/*.svg assets/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: refresh profile cards [skip ci]"
+          git push

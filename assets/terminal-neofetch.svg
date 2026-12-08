@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="421" viewBox="0 0 880 421" role="img" aria-label="Igor — neofetch-style GitHub stats">
+<title>Igor — neofetch-style GitHub stats</title>
+<style>
+  text{font:15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+  .g{fill:#39d353}.w{fill:#e6edf3}.m{fill:#9198a1}.b{font-weight:700}.s{font-size:13px}
+  .art{fill:#39d353;font-size:14px}
+  .row{opacity:0;animation:in .35s ease-out forwards}
+  @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+</style>
+<rect x="0.5" y="0.5" width="879" height="420" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g class="art"><text x="34" y="62" class="art" xml:space="preserve">  ______________________</text><text x="34" y="83" class="art" xml:space="preserve"> |  __________________  |</text><text x="34" y="104" class="art" xml:space="preserve"> | |                  | |</text><text x="34" y="125" class="art" xml:space="preserve"> | |  &gt;_ hello, world | |</text><text x="34" y="146" class="art" xml:space="preserve"> | |                  | |</text><text x="34" y="167" class="art" xml:space="preserve"> | |  $ ship it       | |</text><text x="34" y="188" class="art" xml:space="preserve"> | |__________________| |</text><text x="34" y="209" class="art" xml:space="preserve"> |______________________|</text><text x="34" y="230" class="art" xml:space="preserve">  \  ::::::::::::::::::  \</text><text x="34" y="251" class="art" xml:space="preserve">   \  ::::::::::::::::::  \</text><text x="34" y="272" class="art" xml:space="preserve">    \______________________\</text></g>
+<text x="34" y="302" class="s m">languages (all repos)</text>
+<clipPath id="lb"><rect x="34" y="316" width="290" height="10" rx="5"/></clipPath>
+<g clip-path="url(#lb)"><rect x="34.0" y="316" width="107.0" height="10" fill="#3178c6"/><rect x="141.0" y="316" width="46.2" height="10" fill="#e34c26"/><rect x="187.2" y="316" width="42.0" height="10" fill="#f1e05a"/><rect x="229.2" y="316" width="41.5" height="10" fill="#4F5D95"/><rect x="270.7" y="316" width="24.2" height="10" fill="#663399"/><rect x="294.9" y="316" width="29.1" height="10" fill="#8b949e"/></g>
+<text x="34" y="348" class="s"><tspan fill="#3178c6">■</tspan><tspan class="w"> TypeScript</tspan><tspan class="m"> 36.9%</tspan></text>
+<text x="186" y="348" class="s"><tspan fill="#e34c26">■</tspan><tspan class="w"> HTML</tspan><tspan class="m"> 15.9%</tspan></text>
+<text x="34" y="369" class="s"><tspan fill="#f1e05a">■</tspan><tspan class="w"> JavaScript</tspan><tspan class="m"> 14.5%</tspan></text>
+<text x="186" y="369" class="s"><tspan fill="#4F5D95">■</tspan><tspan class="w"> PHP</tspan><tspan class="m"> 14.3%</tspan></text>
+<text x="34" y="390" class="s"><tspan fill="#663399">■</tspan><tspan class="w"> CSS</tspan><tspan class="m"> 8.3%</tspan></text>
+<text x="186" y="390" class="s"><tspan fill="#8b949e">■</tspan><tspan class="w"> Other</tspan><tspan class="m"> 10.0%</tspan></text>
+<text x="352" y="62"><tspan class="g b">igaaoai</tspan><tspan class="w">@</tspan><tspan class="g b">github</tspan></text>
+<text x="352" y="85" class="w">--------------</text>
+<g class="row" style="animation-delay:0.15s"><text x="352" y="108"><tspan class="g b">OS</tspan><tspan class="w">: macOS · Linux (in the cloud)</tspan></text></g>
+<g class="row" style="animation-delay:0.22s"><text x="352" y="131"><tspan class="g b">Uptime</tspan><tspan class="w">: 2 years, 4 months on GitHub</tspan></text></g>
+<g class="row" style="animation-delay:0.29s"><text x="352" y="154"><tspan class="g b">Shell</tspan><tspan class="w">: zsh · pnpm</tspan></text></g>
+<g class="row" style="animation-delay:0.36s"><text x="352" y="177"><tspan class="g b">Pair</tspan><tspan class="w">: Claude Code</tspan></text></g>
+<g class="row" style="animation-delay:0.43s"><text x="352" y="200"><tspan class="g b">Repos</tspan><tspan class="w">: 49 projects</tspan></text></g>
+<g class="row" style="animation-delay:0.50s"><text x="352" y="223"><tspan class="g b">Langs</tspan><tspan class="w">: TypeScript · HTML · JavaScript</tspan></text></g>
+<g class="row" style="animation-delay:0.57s"><text x="352" y="246"><tspan class="g b">2026</tspan><tspan class="w">: 3,378 contributions</tspan></text></g>
+<g class="row" style="animation-delay:0.64s"><text x="352" y="269"><tspan class="g b">All-time</tspan><tspan class="w">: 3,381 contributions</tspan></text></g>
+<g class="row" style="animation-delay:0.71s"><text x="352" y="292"><tspan class="g b">Streak</tspan><tspan class="w">: 14 days (best 22 days)</tspan></text></g>
+<g class="row" style="animation-delay:0.78s"><text x="352" y="315"><tspan class="g b">Best day</tspan><tspan class="w">: 224 contributions · Nov 22, 2026</tspan></text></g>
+<g class="row" style="animation-delay:0.85s"><text x="352" y="338"><tspan class="g b">Followers</tspan><tspan class="w">: 3</tspan></text></g>
+<rect x="352" y="357" width="26" height="18" fill="#0d1117"/>
+<rect x="378" y="357" width="26" height="18" fill="#ff7b72"/>
+<rect x="404" y="357" width="26" height="18" fill="#3fb950"/>
+<rect x="430" y="357" width="26" height="18" fill="#d29922"/>
+<rect x="456" y="357" width="26" height="18" fill="#58a6ff"/>
+<rect x="482" y="357" width="26" height="18" fill="#bc8cff"/>
+<rect x="508" y="357" width="26" height="18" fill="#39c5cf"/>
+<rect x="534" y="357" width="26" height="18" fill="#b1bac4"/>
+<rect x="352" y="375" width="26" height="18" fill="#6e7681"/>
+<rect x="378" y="375" width="26" height="18" fill="#ffa198"/>
+<rect x="404" y="375" width="26" height="18" fill="#56d364"/>
+<rect x="430" y="375" width="26" height="18" fill="#e3b341"/>
+<rect x="456" y="375" width="26" height="18" fill="#79c0ff"/>
+<rect x="482" y="375" width="26" height="18" fill="#d2a8ff"/>
+<rect x="508" y="375" width="26" height="18" fill="#56d4dd"/>
+<rect x="534" y="375" width="26" height="18" fill="#ffffff"/>
+</svg>

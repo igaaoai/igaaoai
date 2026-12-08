@@ -1,0 +1,5 @@
+# local-only: preview page and the options that weren't picked
+preview/
+options/
+.claude/
+.DS_Store

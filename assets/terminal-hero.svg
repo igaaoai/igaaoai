@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-label="Igor — terminal intro">
+<title>Igor — terminal intro</title>
+<style>
+  text{font:15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+  .p{fill:#39d353;font-weight:700}.w{fill:#e6edf3}.o{fill:#9198a1}.c{fill:#58a6ff;font-weight:700}.y{fill:#e3b341;font-weight:700}
+  .bar{font:12px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#9198a1}
+</style>
+<rect x="0.5" y="0.5" width="879" height="309" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 34 H879" stroke="#30363d"/>
+<path d="M12.5 1 H867.5 A11.5 11.5 0 0 1 879 12.5 V33.5 H1 V12.5 A11.5 11.5 0 0 1 12.5 1 Z" fill="#161b22"/>
+<circle cx="22" cy="17.5" r="6" fill="#ff5f57"/><circle cx="42" cy="17.5" r="6" fill="#febc2e"/><circle cx="62" cy="17.5" r="6" fill="#28c840"/>
+<text x="440" y="22" text-anchor="middle" class="bar">igaaoai@github: ~</text>
+<text x="28" y="72" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="0.50s" fill="freeze"/></text>
+<clipPath id="c0"><rect x="64" y="53" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;900" dur="0.44s" begin="0.50s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<text x="64" y="72" class="w" clip-path="url(#c0)">whoami</text>
+<text x="28" y="98" class="o" opacity="0" xml:space="preserve"><tspan>Igor — full-stack developer from Brazil</tspan><set attributeName="opacity" to="1" begin="1.19s" fill="freeze"/></text>
+<text x="28" y="124" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="1.64s" fill="freeze"/></text>
+<clipPath id="c1"><rect x="64" y="105" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;63.2;72.2;81.3;90.3;99.3;108.4;117.4;900" dur="0.82s" begin="1.64s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<text x="64" y="124" class="w" clip-path="url(#c1)">cat stack.txt</text>
+<text x="28" y="150" class="o" opacity="0" xml:space="preserve"><tspan>TypeScript · Next.js · Astro · React Native · Swift · Supabase · Cloudflare</tspan><set attributeName="opacity" to="1" begin="2.71s" fill="freeze"/></text>
+<text x="28" y="176" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="3.17s" fill="freeze"/></text>
+<clipPath id="c2"><rect x="64" y="157" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;63.2;72.2;81.3;900" dur="0.60s" begin="3.17s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<text x="64" y="176" class="w" clip-path="url(#c2)">ls ~/work</text>
+<text x="28" y="202" class="o" opacity="0" xml:space="preserve"><tspan class="c">web-platforms/</tspan><tspan>  </tspan><tspan class="c">mobile-apps/</tspan><tspan>  </tspan><tspan class="c">macos-utilities/</tspan><tspan>  </tspan><tspan class="c">automation-bots/</tspan><set attributeName="opacity" to="1" begin="4.02s" fill="freeze"/></text>
+<text x="28" y="228" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="4.47s" fill="freeze"/></text>
+<clipPath id="c3"><rect x="64" y="209" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;63.2;72.2;81.3;90.3;99.3;108.4;117.4;126.4;135.4;144.5;153.5;162.5;171.6;180.6;189.6;198.7;207.7;216.7;225.7;234.8;243.8;252.8;900" dur="1.65s" begin="4.47s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<text x="64" y="228" class="w" clip-path="url(#c3)">gh contributions --year 2026</text>
+<text x="28" y="254" class="o" opacity="0" xml:space="preserve"><tspan class="y">3,378</tspan><tspan> contributions · </tspan><tspan class="y">14</tspan><tspan>-day streak · best 22 days</tspan><set attributeName="opacity" to="1" begin="6.37s" fill="freeze"/></text>
+<text x="28" y="280" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="6.82s" fill="freeze"/></text>
+<rect x="64" y="265" width="9" height="18" fill="#39d353" opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.05s" begin="6.82s" repeatCount="indefinite"/></rect>
+</svg>
