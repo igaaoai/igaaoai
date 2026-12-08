@@ -20,5 +20,3 @@
 ### `$ tail -f contributions.log`
 
 <img src="assets/snake-terminal.svg" width="100%" alt="Snake eating the contribution graph"/>
-
-<sub>`cron: daily` · cards regenerate every night via GitHub Actions</sub>
