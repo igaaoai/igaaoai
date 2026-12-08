@@ -21,7 +21,7 @@ jobs:
     env:
       # A personal access token that can read your private repos (classic: `repo` scope,
       # or fine-grained: all repositories, Metadata read-only). Without it the stats cards
-      # are left as they are and only the snake is refreshed.
+      # are left as they are.
       STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
     steps:
       - uses: actions/checkout@v5
@@ -36,17 +36,9 @@ jobs:
         env:
           PROFILE_LOGIN: ${{ github.repository_owner }}
 
-      - name: Build contribution snakes
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-terminal.svg?palette=github-dark&color_snake=#39d353
-            dist/snake-neon.svg?palette=github-dark&color_snake=#ff2bd6&color_dots=#1a0b2e,#3a0ca3,#7209b7,#b5179e,#ff2bd6
-
       - name: Commit changes
+        if: env.STATS_TOKEN != ''
         run: |
-          cp dist/*.svg assets/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
