@@ -18,6 +18,7 @@ concurrency:
 jobs:
   cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     env:
       # A personal access token that can read your private repos (classic: `repo` scope,
       # or fine-grained: all repositories, Metadata read-only). Without it the stats cards
