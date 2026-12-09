@@ -24,12 +24,17 @@ const SERIF = "Georgia,'Iowan Old Style','Times New Roman',serif";
 
 // ---------------------------------------------------------------- data
 
-async function gql(query, variables = {}) {
+async function gql(query, variables = {}, attempt = 1) {
   const res = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: { Authorization: `bearer ${TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-cards' },
     body: JSON.stringify({ query, variables }),
   });
+  // GitHub's GraphQL API sometimes answers 502/503 or a secondary rate limit: wait and retry
+  if ((res.status >= 500 || res.status === 429 || res.status === 403) && attempt < 4) {
+    await new Promise((r) => setTimeout(r, 2000 * attempt));
+    return gql(query, variables, attempt + 1);
+  }
   const json = await res.json();
   if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors || json));
   return json.data;
