@@ -2,13 +2,12 @@
 // Builds every SVG card used by the profile README (all three themes) from live GitHub data.
 // No dependencies. Usage:
 //   STATS_TOKEN=<token> node scripts/build-cards.mjs
-// Env: STATS_TOKEN | GITHUB_TOKEN | GH_TOKEN, PROFILE_LOGIN (default igaaoai), PROFILE_NAME, OUT_DIR (default assets)
+// Env: STATS_TOKEN | GITHUB_TOKEN | GH_TOKEN, PROFILE_LOGIN (default igaaoai), PROFILE_NAME (default: name on the profile), OUT_DIR (default assets)
 // Only aggregates are written (counts, language shares) — never repository names.
 import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const LOGIN = process.env.PROFILE_LOGIN || 'igaaoai';
-const NAME = process.env.PROFILE_NAME || 'Igor';
 const TOKEN = process.env.STATS_TOKEN || process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const OUT = process.env.OUT_DIR || 'assets';
 const EXCLUDE_LANGS = (process.env.EXCLUDE_LANGS || '').split(',').map((s) => s.trim()).filter(Boolean);
@@ -44,7 +43,7 @@ const CAL = 'contributionCalendar{ totalContributions weeks{ contributionDays{ d
 
 async function fetchData() {
   const base = await gql(
-    `query($login:String!){ user(login:$login){ createdAt followers{totalCount}
+    `query($login:String!){ user(login:$login){ name createdAt followers{totalCount}
       contributionsCollection{ contributionYears ${CAL} } } }`,
     { login: LOGIN },
   );
@@ -138,7 +137,7 @@ async function fetchData() {
 
   return {
     login: LOGIN,
-    name: NAME,
+    name: process.env.PROFILE_NAME || u.name || LOGIN,
     thisYear,
     yearTotal,
     pastYear,
