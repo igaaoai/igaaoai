@@ -244,7 +244,7 @@ function terminalNeofetch(d) {
     '   \\  ::::::::::::::::::  \\',
     '    \\______________________\\',
   ];
-  const top = d.langs.filter((l) => l.name !== 'Other').slice(0, 3).map((l) => l.name).join(' · ');
+  const top = d.langs.filter((l) => l.name !== 'Other').slice(0, 3).map((l) => l.name).join(' · ') || 'n/a';
   const rows = [
     ['OS', 'macOS · Linux (in the cloud)'],
     ['Uptime', `${uptimeText(d.uptime)} on GitHub`],
