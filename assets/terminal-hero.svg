@@ -25,7 +25,7 @@
 <text x="28" y="228" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="4.47s" fill="freeze"/></text>
 <clipPath id="c3"><rect x="64" y="209" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.1;27.1;36.1;45.1;54.2;63.2;72.2;81.3;90.3;99.3;108.4;117.4;126.4;135.4;144.5;153.5;162.5;171.6;180.6;189.6;198.7;207.7;216.7;225.7;234.8;243.8;252.8;900" dur="1.65s" begin="4.47s" fill="freeze" calcMode="discrete"/></rect></clipPath>
 <text x="64" y="228" class="w" clip-path="url(#c3)">gh contributions --year 2026</text>
-<text x="28" y="254" class="o" opacity="0" xml:space="preserve"><tspan class="y">3,680</tspan><tspan> contributions · </tspan><tspan class="y">18</tspan><tspan>-day streak · best 22 days</tspan><set attributeName="opacity" to="1" begin="6.37s" fill="freeze"/></text>
+<text x="28" y="254" class="o" opacity="0" xml:space="preserve"><tspan class="y">3,682</tspan><tspan> contributions · </tspan><tspan class="y">18</tspan><tspan>-day streak · best 22 days</tspan><set attributeName="opacity" to="1" begin="6.37s" fill="freeze"/></text>
 <text x="28" y="280" class="p" opacity="0">~ $<set attributeName="opacity" to="1" begin="6.82s" fill="freeze"/></text>
 <rect x="64" y="265" width="9" height="18" fill="#39d353" opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.05s" begin="6.82s" repeatCount="indefinite"/></rect>
 </svg>
